@@ -1,2 +1,2 @@
 # Create-GIF
-custom drawn Peplum GIF
+custom drawn Piplup GIF
