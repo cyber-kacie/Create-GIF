@@ -1,5 +1,4 @@
 # renamed imageio.v3 to "iio" moving forward
-# code whenever working on this project - source ~/gif-project/bin/activate - then use python, not /opt/homebrew/bin/python3
 
 import imageio.v3 as iio
 import numpy as np
